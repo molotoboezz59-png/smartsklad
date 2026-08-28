@@ -1,0 +1,1738 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<companies>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Приволжский федеральный округ, Нижегородская область, городской округ Нижний Новгород, Нижний Новгород, проспект Гагарина, 69</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (908) 158-19-90</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOJYdLxUvseO3iceoeAPuVeX6Xyl7CT4zR8Esc6AJf6QZAhWIkw</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>34343345667</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, Путевой проезд, 13, стр. 1</address>
+        <coordinates>
+            <lat>55.885274</lat>
+            <lon>37.569587</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (962) 686-87-86</number>
+        </phone>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>http://smartsklad.com/</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>199936438284</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Заставская улица, 46, корп. 3</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>219643687545</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Руставели, 5, корп. 2</address>
+        <coordinates>
+            <lat>59.99947</lat>
+            <lon>30.438613</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>44335691155</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Малая Карпатская улица</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>168640911849</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Выборгское шоссе, 200</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="petfriendly" value="allowed_with_all_animals"/>
+        <feature-boolean name="Possible_with_dog" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>228607820713</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Профессора Качалова, 15А</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>http://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>70363485670</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Смарт Склад</name>
+        <address lang="ru">Центральный федеральный округ, Московская область, городской округ Химки, Химки, Коммунальный проезд, 12</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (915) 497-53-34</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>83935298673</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Домостроительная улица, 1М</address>
+        <coordinates>
+            <lat>60.058753</lat>
+            <lon>30.365738</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>109200079811</company-id>
+    </company>
+    <company>
+        <is-online>true</is-online>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Петергофское шоссе, 45</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>194067209453</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, 3-й Рыбацкий проезд, 8</address>
+        <coordinates>
+            <lat>59.831184</lat>
+            <lon>30.495639</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>163691058063</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Чугунная улица, 20АД</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-enum-multiple name="type_parking" value="free_parking"/>
+        <feature-boolean name="ramp" value="1"/>
+        <feature-boolean name="elevator_wheelchair_accessible" value="0"/>
+        <feature-boolean name="call_button" value="1"/>
+        <feature-boolean name="toilet_for_disabled" value="1"/>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-boolean name="wi_fi" value="1"/>
+        <feature-enum-single name="wheelchair_access" value="full_access"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="postpay"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-multiple name="payment_method" value="collect_on_delivery"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <feature-enum-single name="wheelchair_accessible_vocabulary" value="wheelchair_accessible_a"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>52402189437</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Приволжский федеральный округ, Нижегородская область, городской округ Нижний Новгород, Нижний Новгород, улица Коминтерна, 31Б</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (908) 158-19-90</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOJYdLxUvseO3iceoeAPuVeX6Xyl7CT4zR8Esc6AJf6QZAhWIkw</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>159103608300</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Уральская улица, 6</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>74842823543</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, Новомосковский административный округ, район Коммунарка, улица Адмирала Корнилова, вл5</address>
+        <coordinates>
+            <lat>55.604181</lat>
+            <lon>37.461712</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (915) 497-53-34</number>
+        </phone>
+        <phone>
+            <type>phone</type>
+            <number>+7 (812) 986-87-86</number>
+        </phone>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>http://smartsklad.com/</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="separate_waste" value="0"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-single name="wheelchair_accessible_vocabulary" value="wheelchair_accessible_pa"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <feature-enum-multiple name="petfriendly" value="allowed_with_all_animals"/>
+        <feature-boolean name="Possible_with_dog" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>37702496016</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Стародеревенская улица, 36</address>
+        <address-add lang="ru">этаж 2</address-add>
+        <address-add lang="en">floor 2</address-add>
+        <coordinates>
+            <lat>60.007817</lat>
+            <lon>30.24678</lon>
+        </coordinates>
+        <working-time>ежедневно 11:00-18:00</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>81293652047</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Красногвардейский переулок, 23Е</address>
+        <address-add lang="ru">этаж 1</address-add>
+        <coordinates>
+            <lat>59.98394411</lat>
+            <lon>30.31944292</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>82412659990</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Верхне-Каменская улица, 11, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>20741357671</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Домостроительная улица, 1, корп. 5</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="petfriendly" value="allowed_with_all_animals"/>
+        <feature-boolean name="wi_fi" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="billing_to_mobile_phones"/>
+        <feature-enum-multiple name="payment_method" value="collect_on_delivery"/>
+        <feature-enum-multiple name="type_parking" value="free_parking"/>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>60465570850</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Московская область, городской округ Королёв, Королёв, проезд Ярославский, 3В</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (910) 824-99-48</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>174232654870</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Ленинградская область, Всеволожский район, Всеволожское городское поселение, Всеволожск, шоссе Дорога Жизни, 2А</address>
+        <coordinates>
+            <lat>60.01091297</lat>
+            <lon>30.57625111</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 530-08-07</number>
+        </phone>
+        <phone>
+            <type>phone</type>
+            <number>+7 (962) 686-87-86</number>
+        </phone>
+        <phone>
+            <type>phone</type>
+            <number>+7 (812) 214-60-15</number>
+        </phone>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>27686177423</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Обуховской Обороны, 110, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>22428160483</company-id>
+    </company>
+    <company>
+        <is-online>true</is-online>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">СмартСклад</name>
+        <address lang="ru">Приволжский федеральный округ, Нижегородская область, городской округ Нижний Новгород, Нижний Новгород, проспект Героев, 11А</address>
+        <coordinates>
+            <lat>56.317877</lat>
+            <lon>43.897272</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (908) 158-19-90</number>
+        </phone>
+        <url>http://smartsklad.com/</url>
+        <add-url>https://nn.smartsklad.com/</add-url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="separate_waste" value="0"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>64729203986</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Тележная улица, 37</address>
+        <coordinates>
+            <lat>59.92398</lat>
+            <lon>30.379357</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-single name="wheelchair_access" value="unavailable"/>
+        <feature-boolean name="call_button" value="1"/>
+        <feature-boolean name="ramp" value="0"/>
+        <feature-boolean name="cargo_transshipment" value="1"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="insulated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="heated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="unheated_warehouse"/>
+        <feature-enum-single name="wheelchair_accessible_vocabulary" value="wheelchair_accessible_a"/>
+        <feature-boolean name="fulfillment" value="1"/>
+        <feature-enum-multiple name="payment_method" value="subsidized_discounts"/>
+        <feature-enum-multiple name="payment_method" value="discount_system"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="promotions" value="promotions"/>
+        <feature-enum-multiple name="promotions" value="special_offers"/>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="toilet_for_disabled" value="0"/>
+        <feature-boolean name="parking_disabled" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="Possible_with_dog" value="0"/>
+        <feature-enum-multiple name="type_parking" value="free_parking"/>
+        <feature-boolean name="gift_certificate" value="0"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>173463999710</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, 2-й Котляковский переулок, 18</address>
+        <coordinates>
+            <lat>55.643829</lat>
+            <lon>37.636012</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (910) 824-99-48</number>
+        </phone>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>7696981873</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Приволжский федеральный округ, Нижегородская область, городской округ Нижний Новгород, Нижний Новгород, улица Строкина, 5А</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (908) 158-19-90</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>48826551800</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Смарт Склад</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Митрофаньевское шоссе, 18</address>
+        <coordinates>
+            <lat>59.894784036054894</lat>
+            <lon>30.30153098943048</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>222750326781</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, Дорожная улица, 3, корп. 2</address>
+        <coordinates>
+            <lat>55.616729</lat>
+            <lon>37.626817</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>93835033558</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Стародеревенская улица, 36</address>
+        <address-add lang="ru">этаж 2</address-add>
+        <address-add lang="en">floor 2</address-add>
+        <coordinates>
+            <lat>60.007685</lat>
+            <lon>30.246712</lon>
+        </coordinates>
+        <working-time>ежедневно 11:00-18:00</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-single name="wheelchair_access" value="full_access"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>174178079033</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Замшина улица, 4Б</address>
+        <coordinates>
+            <lat>59.968443</lat>
+            <lon>30.393707</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>http://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>30418935007</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Ленинградская область, Всеволожский район, Заневское городское поселение, Кудрово, Солнечная улица, 10, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (812) 214-60-15</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>79633489616</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Объездное шоссе, 60</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>109438693842</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Суздальское шоссе, 18, корп. 3</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>201809093930</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Смарт Склад</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Маршала Новикова, 28</address>
+        <coordinates>
+            <lat>60.027134</lat>
+            <lon>30.273611</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184107521</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <feature-enum-multiple name="type_of_rooms" value="warehouse_rooms"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="rental_of_commercial_real_estate" value="1"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>153965629435</company-id>
+    </company>
+    <company>
+        <is-online>true</is-online>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Обуховской Обороны, 110, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>61883808844</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <shortname lang="en">Smart sklad</shortname>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Московское шоссе, 15А</address>
+        <coordinates>
+            <lat>59.81841</lat>
+            <lon>30.344227</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>http://jivo.chat/q8eKxTKars</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://spb.smartsklad.com/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="separate_waste" value="0"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>183628918085</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Салова, 45Ф</address>
+        <coordinates>
+            <lat>59.89065393032843</lat>
+            <lon>30.382990219394436</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184107521</rubric-id>
+        <feature-enum-multiple name="type_of_rooms" value="warehouse_rooms"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="rental_of_commercial_real_estate" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>140213478833</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Оптиков, 25</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>59571516031</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, территория Каменка</address>
+        <coordinates>
+            <lat>60.035025</lat>
+            <lon>30.26024</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184107521</rubric-id>
+        <feature-enum-multiple name="type_of_rooms" value="warehouse_rooms"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>16884243891</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Полюстровский проспект, 59А</address>
+        <coordinates>
+            <lat>59.973638</lat>
+            <lon>30.378884</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="promotions" value="bonuses"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>126656993428</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Адмирала Трибуца, 10</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>181432548419</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Петергофское шоссе, 45</address>
+        <coordinates>
+            <lat>59.848045432982595</lat>
+            <lon>30.15154826959389</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>205480793831</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Теплый склад</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Ленинский проспект, 55, корп. 4</address>
+        <coordinates>
+            <lat>59.862083</lat>
+            <lon>30.172772</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>97639747463</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Октябрьская набережная, 108, корп. 1Ж</address>
+        <coordinates>
+            <lat>59.865572</lat>
+            <lon>30.490216</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>93602435946</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Краснопутиловская улица, 67</address>
+        <coordinates>
+            <lat>59.861775</lat>
+            <lon>30.285074</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="skladskie_uslugi" value="vremennoe_hranenie"/>
+        <feature-enum-multiple name="skladskie_uslugi" value="sezonnoe_hranenie"/>
+        <feature-enum-multiple name="skladskie_uslugi" value="otvetstvennoe_hranenie"/>
+        <feature-boolean name="Possible_with_dog" value="0"/>
+        <feature-boolean name="cargo_transshipment" value="0"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="insulated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="heated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="unheated_warehouse"/>
+        <feature-boolean name="fulfillment" value="0"/>
+        <feature-boolean name="elevator_wheelchair_accessible" value="0"/>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-boolean name="call_button" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="ramp" value="1"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-boolean name="toilet_for_disabled" value="1"/>
+        <feature-boolean name="parking_disabled" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-single name="wheelchair_accessible_vocabulary" value="wheelchair_accessible_a"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>117028221739</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Малая Митрофаньевская улица, 18</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-boolean name="cargo_transshipment" value="0"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="insulated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="heated_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="unheated_warehouse"/>
+        <feature-enum-single name="wheelchair_accessible_vocabulary" value="wheelchair_accessible_a"/>
+        <feature-boolean name="fulfillment" value="1"/>
+        <feature-boolean name="elevator_wheelchair_accessible" value="0"/>
+        <feature-boolean name="ramp" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="billing_to_mobile_phones"/>
+        <feature-enum-multiple name="payment_method" value="collect_on_delivery"/>
+        <feature-enum-single name="wheelchair_access" value="full_access"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="promotions" value="promotions"/>
+        <feature-enum-multiple name="promotions" value="special_offers"/>
+        <feature-enum-multiple name="promotions" value="bonuses"/>
+        <feature-enum-multiple name="promotions" value="gifts"/>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-boolean name="toilet_for_disabled" value="1"/>
+        <feature-boolean name="parking_disabled" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="preliminary_registration" value="1"/>
+        <feature-boolean name="Possible_with_dog" value="0"/>
+        <feature-boolean name="call_button" value="1"/>
+        <feature-boolean name="gift_certificate" value="0"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>157328954739</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Лапинский проспект, 9</address>
+        <coordinates>
+            <lat>59.978943815168414</lat>
+            <lon>30.464512331428285</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>54208692292</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Торфяная дорога, 21</address>
+        <coordinates>
+            <lat>59.997812</lat>
+            <lon>30.256072</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://spb.smartsklad.com/</url>
+        <add-url>https://smartsklad.com/</add-url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/+78122146015</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="promotions" value="promotions"/>
+        <feature-enum-multiple name="promotions" value="special_offers"/>
+        <feature-boolean name="call_button" value="0"/>
+        <feature-boolean name="elevator_wheelchair_accessible" value="0"/>
+        <feature-boolean name="ramp" value="0"/>
+        <feature-boolean name="sea_containers" value="1"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="unheated_warehouse"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>110253384027</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Смарт Склад</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Софийская улица, 63</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="petfriendly" value="animals_are_prohibited"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="separate_waste" value="1"/>
+        <feature-enum-multiple name="payment_method" value="subsidized_discounts"/>
+        <feature-enum-multiple name="payment_method" value="discount_system"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="electronic_money"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="billing_to_mobile_phones"/>
+        <feature-enum-multiple name="payment_method" value="collect_on_delivery"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="sale_garbage_containers" value="1"/>
+        <feature-boolean name="rent a dumpster" value="1"/>
+        <feature-boolean name="gift_certificate" value="0"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>100299895843</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, Нововладыкинский проезд, 8Б</address>
+        <coordinates>
+            <lat>55.852117</lat>
+            <lon>37.575172</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>https://www.instagram.com/smart.sklad/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="separate_waste" value="0"/>
+        <feature-boolean name="rent a dumpster" value="0"/>
+        <feature-boolean name="sale_garbage_containers" value="0"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>182850695304</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Автобусная улица, 6</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>141065826926</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Пушкинский район, посёлок Шушары, Школьная улица, 130Б</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://t.me/SmartSklad_bot</add-url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>10845581844</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <shortname lang="en">Smart sklad</shortname>
+        <shortname lang="ru">Smart sklad</shortname>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Приморский район, муниципальный округ Коломяги</address>
+        <coordinates>
+            <lat>60.065352</lat>
+            <lon>30.276781</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>http://spb.smartsklad.com/</url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184106932</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="gift_certificate" value="1"/>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-boolean name="toilet_for_disabled" value="0"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="promotions" value="promotions"/>
+        <feature-boolean name="elevator_wheelchair_accessible" value="0"/>
+        <feature-boolean name="ramp" value="0"/>
+        <feature-boolean name="sea_containers" value="1"/>
+        <feature-boolean name="storage_containers" value="1"/>
+        <feature-enum-multiple name="petfriendly" value="allowed_with_all_animals"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="unheated_warehouse"/>
+        <feature-boolean name="Possible_with_dog" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>89845929166</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smartsklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Школьная улица, 37</address>
+        <address-add lang="ru">этаж 5</address-add>
+        <coordinates>
+            <lat>59.987571</lat>
+            <lon>30.265676</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-enum-multiple name="payment_method" value="by_credit_card"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="promotions" value="discounts"/>
+        <feature-enum-multiple name="promotions" value="promotions"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="heated_warehouse"/>
+        <feature-enum-single name="wheelchair_access" value="full_access"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>168322541070</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Салова, 56</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>84863206084</company-id>
+    </company>
+    <company>
+        <is-online>true</is-online>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Митрофаньевское шоссе, 9</address>
+        <coordinates>
+            <lat>59.89894973006926</lat>
+            <lon>30.298710279438342</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>http://spb.smartsklad.com/</url>
+        <add-url>http://smartsklad.com/</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="qr_code"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>224495953880</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Центральный федеральный округ, Москва, Рябиновая улица, 63А</address>
+        <coordinates>
+            <lat>55.68407164316514</lat>
+            <lon>37.4335255246406</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (962) 686-87-86</number>
+        </phone>
+        <url>https://msk.smartsklad.com/</url>
+        <add-url>http://smartsklad.com/</add-url>
+        <add-url>http://instagram.com/sklad.smart</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>http://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>23387791470</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Обуховской Обороны, 49К</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>178323637805</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Приволжский федеральный округ, Нижегородская область, городской округ Нижний Новгород, Нижний Новгород, Автозаводский район, микрорайон Северный, Борская улица, 17Д</address>
+        <coordinates>
+            <lat>56.258738</lat>
+            <lon>43.887669</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (915) 959-13-34</number>
+        </phone>
+        <phone>
+            <type>phone</type>
+            <number>+7 (904) 606-68-00</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>88604284895</company-id>
+    </company>
+    <company>
+        <is-online>true</is-online>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Обуховской Обороны, 110, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>141796148325</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, Суздальское шоссе, 26, корп. 1</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>16795521510</company-id>
+    </company>
+    <company>
+        <name lang="en">Smart Sklad</name>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, улица Оптиков</address>
+        <coordinates>
+            <lat>59.999341</lat>
+            <lon>30.226539</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>http://spb.smartsklad.com/</add-url>
+        <add-url>https://t.me/smartsklad_com</add-url>
+        <add-url>https://wa.me/79626868786</add-url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <feature-enum-multiple name="payment_method" value="prepayment"/>
+        <feature-enum-multiple name="payment_method" value="cash"/>
+        <feature-enum-multiple name="payment_method" value="payment_card"/>
+        <feature-enum-multiple name="payment_method" value="wire_transfer"/>
+        <feature-enum-multiple name="payment_method" value="cashless_payment"/>
+        <feature-enum-multiple name="payment_method" value="online_payment"/>
+        <feature-enum-multiple name="payment_method" value="fast_payment_system"/>
+        <feature-boolean name="payment_by_credit_card" value="1"/>
+        <feature-boolean name="keep_tires" value="1"/>
+        <feature-boolean name="self_storage_warehouse" value="1"/>
+        <feature-enum-multiple name="storage_temperature_regime" value="dry_warehouse"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>79145414799</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Юрия Гагарина, 2, корп. 8</address>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>192159189707</company-id>
+    </company>
+    <company>
+        <name lang="ru">Smart Sklad</name>
+        <shortname lang="ru">Smart Sklad</shortname>
+        <address lang="ru">Северо-Западный федеральный округ, Санкт-Петербург, проспект Культуры, 63</address>
+        <coordinates>
+            <lat>60.078511</lat>
+            <lon>30.37696</lon>
+        </coordinates>
+        <working-time>круглосуточно</working-time>
+        <phone>
+            <type>phone</type>
+            <number>+7 (931) 009-82-13</number>
+        </phone>
+        <url>https://smartsklad.com/</url>
+        <add-url>https://www.instagram.com/sklad.smart/</add-url>
+        <add-url>https://wa.me/79315300807</add-url>
+        <add-url>https://max.ru/u/f9LHodD0cOIs1JW1ZIDQdLgUpDxWRCN8_Aless3Yp6LGZHKeLhTg0awkR8c</add-url>
+        <add-url>https://vk.ru/smart.sklad</add-url>
+        <email>info@smartsklad.com</email>
+        <rubric-id>184105438</rubric-id>
+        <rubric-id>160816688334</rubric-id>
+        <rubric-id>184106932</rubric-id>
+        <feature-boolean name="storage_containers" value="0"/>
+        <actualization-date>28.08.2026</actualization-date>
+        <company-id>92141801725</company-id>
+    </company>
+</companies>
